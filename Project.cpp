@@ -1,0 +1,533 @@
+#include <iostream>
+#include <conio.h>
+#include "gotoxy.h"
+#include <windows.h>
+using namespace std;
+
+int main()
+	
+ 		// For W:
+{
+  for (int i=1, j=2;j<=10; j++)
+    {
+        gotoxy(i, j);
+        cout << "*";
+        Sleep(50);
+    }
+
+	for (int i=1, j=10;i<=5; i++,j--)
+    {
+        gotoxy(i, j);
+        cout << "*";
+        Sleep(50);
+    }
+
+		for (int i=5, j=6;i<=9; i++,j++)
+    {
+        gotoxy(i, j);
+        cout << "*";
+        Sleep(50);
+    }
+
+	  for (int i=9, j=9;j>=2; j--)
+    {
+        gotoxy(i, j);
+        cout << "*";
+        Sleep(50);
+    }
+    // For A:
+    for(int i=12, j=10; j>=2; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+	  for(int i=12, j=2; i<=18; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=18, j=2; j<=10; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=12, j=6; j<=7,i<=18; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+	  // For Q:
+      for(int i=20, j=2; j<=10; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	 for(int i=20, j=10; i<=28; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=28, j=10; j>=2; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=28, j=2; i>=20; i--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+		 for(int i=26, j=6; i<=31; i++,j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+  // For A:
+	 for(int i=32, j=10; j>=2; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=32, j=2; i<=38; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+		 for(int i=38, j=2; j<=10; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	  for(int i=32, j=6; i<=38; i++)
+	  {
+	  	gotoxy(i,j);
+	  	cout<<"*";
+	  	Sleep(50);
+	  }
+
+	  // For S:
+	  	  for(int i=45, j=2; i>=40; i--)
+	  {
+	  	gotoxy(i,j);
+	  	cout<<"*";
+	  	Sleep(50);
+	  }
+
+	  	 for(int i=40, j=2; j<=6; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+
+	  	  for(int i=40, j=6; i<=45; i++)
+	  {
+	  	gotoxy(i,j);
+	  	cout<<"*";
+	  	Sleep(50);
+	  }
+
+	  	 for(int i=45, j=6; j<=10; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(50);
+	}
+
+	     for(int i=45, j=10; i>=40; i--)
+	  {
+	  	gotoxy(i,j);
+	  	cout<<"*";
+	  	Sleep(50);
+
+
+	  }
+      cout<<endl;
+
+
+       // AHMAD
+	   // For A:
+	 for(int i=12, j=20; j>=12; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+		 for(int i=12, j=12; i<=19; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=19, j=12; j<=20; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=13, j=16; i<=19; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+	
+	   //For H:
+		for(int i=21, j=12; j<=20; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+  
+    	 for(int i=21, j=16; i<=27; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+			for(int i=27, j=12; j<=20; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+	//For M:
+
+	 for(int i=29, j=20; j>=12; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+    	for(int i=29, j=12; j<=15; i++,j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+	  	for(int i=34, j=16; j>=12; i++,j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+		 for(int i=38, j=12; j<=20; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	
+	   // For A:
+	 for(int i=40, j=20; j>=12; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=40, j=12; i<=47; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=47, j=12; j<=20; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=40, j=16; i<=47; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+
+		   // For D:
+	 for(int i=49, j=20; j>=12; j--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=49, j=12; i<=54; i++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=55, j=13; j<=19; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+
+		 for(int i=54, j=20; i>=49; i--)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	 // Foundation
+      // for F
+    cout<<endl;
+    for(int i=2, j=22; j<=28; j++)
+    {
+    	gotoxy(i,j);
+    	cout<<"*";
+    	Sleep(20);
+	}
+	for(int i=2,j=22; i<=7; i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	for(int i=2,j=25;i<=7;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+
+		// O
+	for(int i=15, j=22; i>=9;i--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	for(int i=9, j=22; j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+    for(int i=9, j=28 ;i<=15;i++)
+    	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	for(int i=15, j=28; j>=22;j--)
+		{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	  // U
+	for(int i=17, j=22; j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	for(int i=17, j=28; i<=23 ;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	for(int i=23, j=28;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	// N
+		for(int i=25, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=25, j=22 ;j<=28,i<=31;i++,j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+			for(int i=31, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	// D
+	
+			for(int i=33, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+			for(int i=33, j=22 ;i<=38;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+			for(int i=39, j=23 ;j<=27;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+			for(int i=38, j=28 ;i>=33;i--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	//  A
+			for(int i=41, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=41, j=22 ;i<=47;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=47, j=22 ;j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=41, j=25 ;i<=46;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	// T
+	for(int i=54,j=22; j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=50,j=22; i<=58;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	// I
+		for(int i=60,j=22; i<=64;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=62,j=22; j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=60,j=28; i<=64;i++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	
+	// O
+	
+		for(int i=72, j=22; i>=66;i--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	for(int i=66, j=22; j<=28;j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+    for(int i=66, j=28 ;i<=72;i++)
+    	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+	for(int i=72, j=28; j>=22;j--)
+		{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		// N
+		for(int i=74, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+		for(int i=74, j=22 ;j<=28,i<=80;i++,j++)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+			for(int i=80, j=28 ;j>=22;j--)
+	{
+		gotoxy(i,j);
+		cout<<"*";
+		Sleep(20);
+	}
+}
