@@ -6,11 +6,10 @@ Object-oriented programming lab work in C++. The main program draws my name in a
 
 | File | What it does |
 |---|---|
-| `Project open.cpp` | Main version. A class with separate drawing methods writes WAQAS, AHMAD and FOUNDATION, then a final letter U |
-| `Project.cpp` | Earlier version with all the drawing code in `main()` |
-| `Square shap.cpp` | A class that prints a symmetric number pattern with nested loops |
+| `name_pattern.cpp` | Main version. A class with separate drawing methods writes WAQAS, AHMAD and FOUNDATION, then a final letter U |
+| `name_pattern_first_version.cpp` | Earlier version with all the drawing code in `main()` |
+| `number_pattern.cpp` | A class that prints a symmetric number pattern with nested loops |
 | `gotoxy.h` | Helper that moves the console cursor to a column and row |
-| `Open ended LAB c++.cpp` | Unfinished draft. It does not compile and is kept for history |
 
 ## What it practises
 
@@ -23,14 +22,14 @@ Object-oriented programming lab work in C++. The main program draws my name in a
 The name programs use `windows.h` and `conio.h`, so they need Windows and a compiler such as MinGW g++.
 
 ```bash
-g++ "Project open.cpp" -o name_pattern.exe
+g++ name_pattern.cpp -o name_pattern.exe
 name_pattern.exe
 ```
 
-`Square shap.cpp` uses only standard C++ and runs on any system:
+`number_pattern.cpp` uses only standard C++ and runs on any system:
 
 ```bash
-g++ "Square shap.cpp" -o number_pattern
+g++ number_pattern.cpp -o number_pattern
 ```
 
 Its output:

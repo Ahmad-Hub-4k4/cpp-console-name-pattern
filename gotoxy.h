@@ -1,10 +1,12 @@
-#include<windows.h>
-void gotoxy(int x, int y) 
-{ 
-HANDLE console = GetStdHandle(STD_OUTPUT_HANDLE);
-COORD CursorPosition;
-CursorPosition.X = x; // Locates column
-CursorPosition.Y = y; // Locates Row
-SetConsoleCursorPosition(console,CursorPosition); // Sets position for next thing to be printed 
-}
+#pragma once
+#include <windows.h>
 
+// Moves the console cursor to column x and row y, so the next character prints there.
+inline void gotoxy(int x, int y)
+{
+    HANDLE console = GetStdHandle(STD_OUTPUT_HANDLE);
+    COORD position;
+    position.X = static_cast<SHORT>(x);
+    position.Y = static_cast<SHORT>(y);
+    SetConsoleCursorPosition(console, position);
+}
