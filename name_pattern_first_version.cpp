@@ -56,7 +56,7 @@ int main()
     	Sleep(50);
 	}
 
-	  for(int i=12, j=6; j<=7,i<=18; i++)
+	  for(int i=12, j=6; i<=18; i++)
     {
     	gotoxy(i,j);
     	cout<<"*";
@@ -385,7 +385,7 @@ int main()
 		cout<<"*";
 		Sleep(20);
 	}
-		for(int i=25, j=22 ;j<=28,i<=31;i++,j++)
+		for(int i=25, j=22 ;i<=31;i++,j++)
 	{
 		gotoxy(i,j);
 		cout<<"*";
@@ -518,7 +518,7 @@ int main()
 		cout<<"*";
 		Sleep(20);
 	}
-		for(int i=74, j=22 ;j<=28,i<=80;i++,j++)
+		for(int i=74, j=22 ;i<=80;i++,j++)
 	{
 		gotoxy(i,j);
 		cout<<"*";

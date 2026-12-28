@@ -342,7 +342,7 @@ public:
 		cout<<"*";
 		Sleep(20);
 	}
-		for(int i=25, j=22 ;j<=28,i<=31;i++,j++)
+		for(int i=25, j=22 ;i<=31;i++,j++)
 	{
 		gotoxy(i,j);
 		cout<<"*";
@@ -477,7 +477,7 @@ public:
 		cout<<"*";
 		Sleep(20);
 	}
-		for(int i=74, j=22 ;j<=28,i<=80;i++,j++)
+		for(int i=74, j=22 ;i<=80;i++,j++)
 	{
 		gotoxy(i,j);
 		cout<<"*";
